@@ -189,51 +189,51 @@ El atributo data-status="planned" marca planes futuros. Usa "available" solo par
  data-es="Monta un cine en tu mundo, comparte un video con todos o llena la pantalla de GIFs."
  data-en="Build a cinema in your world, play a video for everyone or fill the screen with GIFs.">
 <div class="editions">
-<section class="release" data-status="available" data-label="Kovela Playback 1.0.0">
-<div lang="es"><strong>Fabric · Minecraft 1.21.1 · Java 21</strong><p>Cliente y servidor · <a href="https://fabricmc.net/use/installer/">Fabric Loader</a> 0.16.0 o superior y <a href="https://modrinth.com/mod/fabric-api">Fabric API</a> para 1.21.1.</p><p>Videos en el cliente · <a href="https://modrinth.com/mod/watermedia">WaterMedia 3.0.4</a> y <a href="https://modrinth.com/mod/watermedia-binaries">WaterMedia Binaries 3.0.4</a>.</p></div>
-<div lang="en"><strong>Fabric · Minecraft 1.21.1 · Java 21</strong><p>Client and server · <a href="https://fabricmc.net/use/installer/">Fabric Loader</a> 0.16.0 or later and <a href="https://modrinth.com/mod/fabric-api">Fabric API</a> for 1.21.1.</p><p>Video on the client · <a href="https://modrinth.com/mod/watermedia">WaterMedia 3.0.4</a> and <a href="https://modrinth.com/mod/watermedia-binaries">WaterMedia Binaries 3.0.4</a>.</p></div>
+<section class="release" data-label="Fabric">
+<div lang="es"><p>Instala <a href="https://fabricmc.net/use/installer/">Fabric Loader</a> para tu versión de Minecraft. Descarga Kovela Playback para Fabric y la versión de <a href="https://modrinth.com/mod/fabric-api">Fabric API</a> que te pida el mod.</p></div>
+<div lang="en"><p>Install <a href="https://fabricmc.net/use/installer/">Fabric Loader</a> for your Minecraft version. Download Kovela Playback for Fabric and the version of <a href="https://modrinth.com/mod/fabric-api">Fabric API</a> listed for that build.</p></div>
 </section>
-<section class="release" data-status="planned" data-label="Forge">
-<div lang="es"><p>Se prevé una edición para Forge y soporte para más versiones de Minecraft. Las versiones y fechas aún no están confirmadas.</p></div>
-<div lang="en"><p>A Forge build and support for more Minecraft versions are planned. Versions and release dates are still to be confirmed.</p></div>
+<section class="release" data-label="Forge">
+<div lang="es"><p>Instala <a href="https://files.minecraftforge.net/">Forge</a> para tu versión de Minecraft. Al descargar Kovela Playback, elige el archivo para Forge y revisa qué dependencias necesita esa versión.</p></div>
+<div lang="en"><p>Install <a href="https://files.minecraftforge.net/">Forge</a> for your Minecraft version. Choose the Forge download of Kovela Playback and check which dependencies it needs.</p></div>
 </section>
 </div>
 <article lang="es">
-<section data-key="start">
-<h2>Primeros pasos</h2>
-<p>Vamos a probar el mod con un GIF que solo verás tú. Abre un mundo con trucos activados o entra a un servidor donde tengas permisos de operador.</p>
-<section class="level3">
-<h3>Tu primer sticker</h3>
-<ol type="1">
-<li>Completa <a href="#es/playback/install">la instalación</a> y abre Minecraft una vez para crear la carpeta del mod.</li>
-<li>Guarda un GIF animado como <code>prueba.gif</code> en <code>config/kovela_playback/</code> dentro de la instancia de Minecraft.</li>
-<li>Abre el chat y ejecuta este comando. Verás el GIF en el centro durante cinco segundos.</li>
-</ol>
-<pre><code>/kpb sticker @s prueba.gif 5000 80 80 50 50</code></pre>
-<blockquote>
-<p>Los siete comandos requieren nivel de permiso 2 o superior. Usa <code>@s</code> para ti, <code>@a</code> para todos o el nombre de un jugador. Desde la consola, usa un nombre o <code>@a</code>.</p>
-</blockquote>
-</section>
-</section>
 <section data-key="install">
 <h2>Instalación</h2>
-<p>Si juegas con amigos, instalen la misma versión de Kovela Playback en el servidor y en sus equipos.</p>
+<p>Primero fíjate en qué versión de Minecraft juegas y si usas Fabric o Forge. Te dejo los pasos para los dos. Solo tienes que seguir los de tu loader. :)</p>
 <div class="releases"></div>
 
 <section class="level3">
-<h3>En cada cliente</h3>
+<h3>En tu Minecraft</h3>
 <ol type="1">
-<li>Instala el loader y la versión de Java que aparecen arriba.</li>
-<li>Copia el JAR de Kovela Playback y las dependencias de esa edición en <code>mods/</code>. Retira cualquier copia anterior.</li>
-<li>Para reproducir videos, instala la combinación de WaterMedia indicada para tu versión. Las imágenes y los GIF se leen con Java.</li>
-<li>Inicia el juego para crear <code>config/kovela_playback/</code> y coloca allí tus archivos multimedia.</li>
+<li>Antes de poner el mod, revisa que el archivo coincida con tu versión de Minecraft y tu loader. Fíjate también en la versión de Java que necesitas.</li>
+<li>Abre la carpeta de tu instancia y entra a <code>mods/</code>. Si ya tenías una versión anterior de Kovela Playback, quítala antes de poner el nuevo <code>.jar</code> y sus dependencias.</li>
+<li>Si vas a poner videos, instala <a href="https://modrinth.com/mod/watermedia">WaterMedia</a> y, si tu versión lo necesita, <a href="https://modrinth.com/mod/watermedia-binaries">WaterMedia Binaries</a>.</li>
+<li>Abre Minecraft una vez y vuelve a la carpeta de tu instancia. Dentro de <code>config/</code> ya debería aparecer <code>kovela_playback/</code>. Ahí van tus videos, imágenes y GIF.</li>
 </ol>
 </section>
 <section class="level3">
-<h3>En el servidor</h3>
-<p>Instala el loader y las dependencias que aparecen arriba. Añade el mod a <code>mods/</code> y reinicia el servidor. WaterMedia solo se necesita en los clientes que reproducen video.</p>
+<h3>Si tienes un servidor</h3>
+<p>Usa la misma versión de Minecraft, el mismo loader y la misma versión de Kovela Playback que tus jugadores. Pon el <code>.jar</code> del mod y las dependencias del servidor en <code>mods/</code> y reinicia el servidor. WaterMedia solo hace falta en el Minecraft de cada jugador que vaya a ver videos.</p>
 <blockquote>
-<p>El servidor envía órdenes. Distribuye los archivos locales a cada jugador antes del evento. La reproducción puede empezar en momentos distintos según el tiempo de carga de cada equipo.</p>
+<p>Si vas a hacer un evento, te recomiendo pasarles los archivos a todos antes de empezar. Cada jugador tiene que guardarlos en <code>config/kovela_playback/</code> con el mismo nombre que uses en el comando. El servidor manda la orden de reproducirlos, pero cada equipo puede tardar un poco más o menos en cargarlos.</p>
+</blockquote>
+</section>
+</section>
+<section data-key="start">
+<h2>Primeros pasos</h2>
+<p>Si es la primera vez que usas Kovela Playback, te recomiendo probarlo con un GIF antes de ponerlo para todo el servidor. Así ves cómo queda y puedes ajustar el tamaño sin que los demás lo vean. :)</p>
+<section class="level3">
+<h3>Vamos a poner un GIF en tu pantalla</h3>
+<ol type="1">
+<li>Elige el GIF que quieras. Para esta prueba ponle de nombre <code>prueba.gif</code> y guárdalo en <code>config/kovela_playback/</code>, dentro de la carpeta de la instancia que estás usando.</li>
+<li>Entra a un mundo con los trucos activados o a un servidor donde tengas permisos de operador. Abre el chat y pega este comando.</li>
+</ol>
+<pre><code>/kpb sticker @s prueba.gif 5000 80 80 50 50</code></pre>
+<p>¿Te salió el GIF en el centro de la pantalla? Si desapareció a los cinco segundos, ¡ya está! El <code>5000</code> es lo que dura en milisegundos. Si quieres que se quede cinco minutos, cámbialo por <code>300000</code>.</p>
+<blockquote>
+<p>Usé <code>@s</code> para que solo te salga a ti. Para que lo vean todos, cambia <code>@s</code> por <code>@a</code>. También puedes poner el nombre de un jugador. Desde la consola usa su nombre o <code>@a</code>. Los siete comandos necesitan permisos de nivel 2 o superior.</p>
 </blockquote>
 </section>
 </section>
@@ -352,41 +352,41 @@ El atributo data-status="planned" marca planes futuros. Usa "available" solo par
 </section>
 </article>
 <article lang="en">
-<section data-key="start">
-<h2>Quick start</h2>
-<p>Try a GIF that only you can see. Open a world with cheats enabled or join a server where you have operator permissions.</p>
-<section class="level3">
-<h3>Your first sticker</h3>
-<ol type="1">
-<li>Complete <a href="#en/playback/install">the installation</a> and launch Minecraft once to create the mod folder.</li>
-<li>Save an animated GIF as <code>prueba.gif</code> in your Minecraft instance’s <code>config/kovela_playback/</code> folder.</li>
-<li>Open chat and run this command. The GIF will appear in the center for five seconds.</li>
-</ol>
-<pre><code>/kpb sticker @s prueba.gif 5000 80 80 50 50</code></pre>
-<blockquote>
-<p>All seven commands require permission level 2 or higher. Use <code>@s</code> for yourself, <code>@a</code> for everyone or a player name. From the console, use a name or <code>@a</code>.</p>
-</blockquote>
-</section>
-</section>
 <section data-key="install">
 <h2>Installation</h2>
-<p>Check your file’s compatibility before installing. Use the same Kovela Playback build on the server and every client.</p>
+<p>First, check your Minecraft version and whether you use Fabric or Forge. I’ve included both options below. Just follow the one that matches your setup. :)</p>
 <div class="releases"></div>
 
 <section class="level3">
-<h3>On each client</h3>
+<h3>On your computer</h3>
 <ol type="1">
-<li>Set up a Minecraft Java instance using the loader and Java version listed for your download.</li>
-<li>Copy the Kovela Playback JAR and the dependencies for that build into <code>mods/</code>. Remove older copies.</li>
-<li>To play video, install the WaterMedia combination listed for your version. Images and GIFs use Java’s built-in decoder.</li>
-<li>Start the game to create <code>config/kovela_playback/</code> and place your media files there.</li>
+<li>Make sure the file matches your Minecraft version and loader. Check which Java version you need, too.</li>
+<li>Open your Minecraft instance’s <code>mods/</code> folder. If you have an older copy of Kovela Playback, remove it before adding the new <code>.jar</code> and its dependencies.</li>
+<li>To play videos, install <a href="https://modrinth.com/mod/watermedia">WaterMedia</a> and, if your version needs it, <a href="https://modrinth.com/mod/watermedia-binaries">WaterMedia Binaries</a>.</li>
+<li>Launch Minecraft once, then go back to your instance folder. You should see <code>kovela_playback/</code> inside <code>config/</code>. That’s where your videos, images and GIFs go.</li>
 </ol>
 </section>
 <section class="level3">
-<h3>On the server</h3>
-<p>Install the loader and server dependencies shown for the build. Add the mod to <code>mods/</code> and restart the server. Only clients playing video need WaterMedia.</p>
+<h3>If you run a server</h3>
+<p>Use the same Minecraft version, loader and Kovela Playback build as your players. Put the mod’s <code>.jar</code> and its server dependencies in <code>mods/</code>, then restart the server. Only players watching videos need WaterMedia on their computers.</p>
 <blockquote>
-<p>The server sends commands. Distribute local files to each player before the event. Playback can start at slightly different times depending on each device’s load time.</p>
+<p>If you’re hosting an event, I’d send everyone the files ahead of time. Each player needs to save them in <code>config/kovela_playback/</code> with the same filenames you use in the commands. The server sends the playback command, but each computer may take a little longer or less time to load the files.</p>
+</blockquote>
+</section>
+</section>
+<section data-key="start">
+<h2>Quick start</h2>
+<p>If this is your first time using Kovela Playback, I’d try a GIF on your own screen first. That way you can get the size right before everyone on the server sees it. :)</p>
+<section class="level3">
+<h3>Let’s put a GIF on your screen</h3>
+<ol type="1">
+<li>Pick any animated GIF you like. For this test, name it <code>prueba.gif</code> and save it in <code>config/kovela_playback/</code> inside the Minecraft instance you’re using.</li>
+<li>Open a world with cheats enabled or join a server where you’re an operator. Open chat and paste this command.</li>
+</ol>
+<pre><code>/kpb sticker @s prueba.gif 5000 80 80 50 50</code></pre>
+<p>Did the GIF pop up in the middle of your screen and disappear after five seconds? You’re all set! The <code>5000</code> is the duration in milliseconds. Change it to <code>300000</code> to keep the GIF on screen for five minutes.</p>
+<blockquote>
+<p>I used <code>@s</code> so only you can see it. Swap it for <code>@a</code> to show everyone, or use a player’s name. From the console, use a name or <code>@a</code>. All seven commands need permission level 2 or higher.</p>
 </blockquote>
 </section>
 </section>
@@ -548,7 +548,7 @@ function home(){
  $('h2',a).textContent=m.name;$('p',a).textContent=m[lang];icon(m,a);
  const bar=document.createElement('div');bar.className='shortcuts';
  const actions=m.id==='playback'?{install:tr('Instalar el mod','Install the mod'),video:tr('Reproducir un video','Play a video'),stickers:tr('Poner un GIF','Show a GIF'),world:tr('Crear una pantalla','Build a screen')}:null;
- for(const s of sections(m).slice(1,5))link(bar,path(m,s.dataset.key),actions?.[s.dataset.key]||$('h2',s).textContent);
+ for(const s of (actions?sections(m).filter(s=>Object.hasOwn(actions,s.dataset.key)):sections(m).slice(1,5)))link(bar,path(m,s.dataset.key),actions?.[s.dataset.key]||$('h2',s).textContent);
  if(bar.children.length)card.append(bar);
  $('.cards').append(card)
  }
@@ -583,11 +583,11 @@ function reader(m,key){
  article.append(s.cloneNode(true))
  });
  for(const block of all('.releases',article))for(const edition of all('.release',m.root)){
- const planned=edition.dataset.status==='planned',box=document.createElement('div');
- box.className='compat'+(planned?' plan':'');
- box.innerHTML='<div class="row"><b></b><small></small></div>';
+ const box=document.createElement('div');
+ box.className='compat';
+ box.innerHTML='<div class="row"><b></b></div>';
  $('b',box).textContent=edition.dataset.label;
- $('small',box).textContent=planned?tr('Previsto','Planned'):tr('Edición actual','Current build');
+
  box.append($('[lang="'+lang+'"]',edition).cloneNode(true));block.append(box)
  }
  all('pre',article).forEach(copy);
